@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Assignment 15 - Form Inputs</title>
+</head>
+<body>
+
+  <form>
+    <!-- fieldset groups the fields and legend gives it a title -->
+    <fieldset>
+      <legend>Personal Details</legend>
+
+      <p>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name">
+      </p>
+
+      <p>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email">
+      </p>
+
+      <p>
+        <label for="pass">Password:</label>
+        <input type="password" id="pass" name="pass">
+      </p>
+
+      <p>
+        Gender:
+        <!-- Both radio buttons have the same name so only one can be chosen -->
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label>
+      </p>
+
+      <p>
+        Hobbies:
+        <input type="checkbox" id="reading" name="hobby" value="reading">
+        <label for="reading">Reading</label>
+        <input type="checkbox" id="coding" name="hobby" value="coding">
+        <label for="coding">Coding</label>
+      </p>
+
+      <p>
+        <label for="dob">DOB:</label>
+        <input type="date" id="dob" name="dob">
+      </p>
+    </fieldset>
+  </form>
+
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<!-- lang tells the screen reader which language the page is in -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Assignment 11 - Accessibility</title>
+</head>
+<body>
+
+  <!-- Skip link helps keyboard users to jump directly to the content -->
+  <a href="#main">Skip to main content</a>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Help</a>
+  </nav>
+
+  <main id="main">
+    <h1>Accessible Page</h1>
+
+    <!-- alt text describes the image -->
+    <img src="notice.png" alt="Notice board of the college" width="280" height="25">
+
+    <!-- aria-label gives a name to a button that has only a symbol -->
+    <button aria-label="Close notice">X</button>
+
+    <!-- label is joined to the input using for and id -->
+    <p>
+      <label for="search">Search:</label>
+      <input type="text" id="search" name="search">
+    </p>
+  </main>
+
+</body>
+</html>

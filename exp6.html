@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ShopEasy Product Page</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: white;
+        }
+
+        .main {
+            border: 1px solid black;
+            background-color: #f7f7fb;
+            padding: 10px;
+            height: 330px;
+        }
+
+        .header {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .product {
+            width: 190px;
+            background-color: white;
+            padding: 8px;
+            margin: 15px auto;
+            border: 1px solid #ddd;
+        }
+
+        .image {
+            height: 115px;
+            background-color: #eee;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .shirt {
+            width: 125px;
+            height: 105px;
+            background-color: #087d4b;
+            clip-path: polygon(
+                25% 0, 75% 0,
+                100% 25%, 85% 40%,
+                75% 30%, 75% 100%,
+                25% 100%, 25% 30%,
+                15% 40%, 0 25%
+            );
+        }
+
+        h4 {
+            margin: 5px 0;
+            font-size: 13px;
+        }
+
+        p {
+            font-size: 9px;
+            color: gray;
+            margin: 5px 0;
+        }
+
+        .price {
+            color: green;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .old {
+            color: gray;
+            text-decoration: line-through;
+            font-size: 10px;
+        }
+
+        button {
+            width: 100%;
+            background-color: #0870c9;
+            color: white;
+            border: none;
+            padding: 7px;
+            margin-top: 8px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="main">
+
+        <div class="header">
+            ShopEasy
+        </div>
+
+        <div class="product">
+
+            <div class="image">
+                <div class="shirt"></div>
+            </div>
+
+            <h4>Classic Cotton T-Shirt</h4>
+
+            <p>
+                Soft, breathable cotton. Regular fit.
+                Available in multiple colors.
+            </p>
+
+            <span class="price">₹799</span>
+            <span class="old">₹1,499</span>
+
+            <button>Add to Cart</button>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
